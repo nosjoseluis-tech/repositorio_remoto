@@ -1,3 +1,4 @@
-print("hello")
-print("other hello")
-print("another hello")
+def new_function():
+    print("hello")
+
+new_function()
